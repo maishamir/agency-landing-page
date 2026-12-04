@@ -1,0 +1,63 @@
+@mixin fraunces($size, $height, $spacing) {
+  font-family: "Fraunces", serif;
+  font-weight: 900;
+  font-size: $size;
+  line-height: $line-height;
+  letter-spacing: $spacing;
+}
+
+@mixin barlow($size, $height, $spacing) {
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-size: $size;
+  line-height: $line-height;
+  letter-spacing: $spacing;
+}
+
+@mixin tp1 {
+  @include fraunces(3.5rem, 125%, 9px);
+}
+
+@mixin tp2 {
+  @include fraunces(2.625rem, 125%, 6px);
+}
+
+@mixin tp3 {
+  @include fraunces(2.5rem, 125%, 0px);
+}
+
+@mixin tp4 {
+  @include fraunces(2rem, 125%, 0px);
+}
+
+@mixin tp5 {
+  @include fraunces(1.75rem, 125%, 0px);
+}
+
+@mixin tp6 {
+  @include fraunces(1.25rem, 125%, 4px);
+}
+
+@mixin tp7 {
+  @include fraunces(1.125rem, 125%, 0px);
+}
+
+@mixin tp8 {
+  @include fraunces(0.9375rem, 165%, 1px);
+}
+
+@mixin tp9 {
+  @include barlow(1.25rem, 125%, 0px);
+}
+
+@mixin tp10 {
+  @include barlow(1.125rem, 165%, 0px);
+}
+
+@mixin tp11 {
+  @include barlow(1rem, 170%, 0px);
+}
+
+@include tp12 {
+  @include barlow(0.875rem, 180%, 0px);
+}
