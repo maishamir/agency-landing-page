@@ -58,6 +58,6 @@
   @include barlow(1rem, 170%, 0px);
 }
 
-@include tp12 {
+@mixin tp12 {
   @include barlow(0.875rem, 180%, 0px);
 }
