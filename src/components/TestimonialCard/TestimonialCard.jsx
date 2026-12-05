@@ -1,3 +1,4 @@
+import "./TestimonialCard.scss";
 import img from "../../assets/images/image-emily.jpg";
 
 function TestimonialCard() {
@@ -17,7 +18,7 @@ function TestimonialCard() {
 
       <div className="testimonialCard__author">
         <p className="testimonialCard__name">Emily R.</p>
-        <p className="testimonialCard__role">Marketing directior</p>
+        <p className="testimonialCard__role">Marketing Director</p>
       </div>
     </article>
   );
