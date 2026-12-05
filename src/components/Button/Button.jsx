@@ -1,7 +1,7 @@
-import React from "react";
+import "./Button.scss";
 
-function Button() {
-  return <button className="button">Learn More</button>;
+function Button({variant="yellow"}) {
+  return <button className={`button ${variant === "yellow" ? "button--yellow" : "button--red" }`}>Learn More</button>;
 }
 
 export default Button;

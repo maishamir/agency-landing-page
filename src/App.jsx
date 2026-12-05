@@ -9,6 +9,7 @@ function App() {
     <div className="app">
       <NavBar />
       <Button />
+      <Button variant="red" />
       <TestimonialCard />
       <Footer />
     </div>

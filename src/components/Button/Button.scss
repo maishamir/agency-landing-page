@@ -1,0 +1,51 @@
+@use "../../styles/mixins" as *;
+@use "../../styles/typography" as *;
+@use "../../styles/variables" as *;
+
+.button {
+  @include tp8;
+  color: $grey-950;
+  border: none;
+  background-color: transparent;
+  position: relative;
+  padding: 0.5938rem;
+  padding-bottom: 0;
+  z-index: 1;
+  text-transform: uppercase;
+  cursor: pointer;
+
+  &--yellow {
+    &::after {
+      content: "";
+      position: absolute;
+      right: 0;
+      background-color: $yellow-500;
+      opacity: 0.25;
+      border-radius: 1.75rem;
+      width: 100%;
+      height: 0.625rem;
+      bottom: 0.125rem;
+      z-index: -1;
+    }
+  }
+  &--red {
+    &::after {
+      content: "";
+      position: absolute;
+      right: 0;
+      background-color: $red-400;
+      opacity: 0.25;
+      border-radius: 1.75rem;
+      width: 100%;
+      height: 0.625rem;
+      bottom: 0.125rem;
+      z-index: -1;
+    }
+  }
+
+  &:hover {
+    &::after {
+      opacity: 1;
+    }
+  }
+}
