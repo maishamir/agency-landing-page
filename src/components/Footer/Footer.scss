@@ -26,6 +26,10 @@
       text-decoration: none;
       color: $green-500;
       @include tp10;
+
+      &:hover {
+        color: white;
+      }
     }
   }
 
@@ -40,4 +44,5 @@
        fill: white; 
     }
   }
+  
 }
