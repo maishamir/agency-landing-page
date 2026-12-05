@@ -1,44 +1,54 @@
-import logo from "../../assets/images/logo.svg";
-import fbLogo from "../../assets/images/icon-facebook.svg";
-import instaLogo from "../../assets/images/icon-instagram.svg";
-import twitterLogo from "../../assets/images/icon-twitter.svg";
-import pinLogo from "../../assets/images/icon-pinterest.svg";
+import "./Footer.scss";
+import Logo from "../../assets/images/logo.svg?react";
+import FbLogo from "../../assets/images/icon-facebook.svg?react";
+import InstaLogo from "../../assets/images/icon-instagram.svg?react";
+import TwitterLogo from "../../assets/images/icon-twitter.svg?react";
+import PinLogo from "../../assets/images/icon-pinterest.svg?react";
 
 function Footer() {
   return (
     <footer className="footer">
-      <img src={logo} alt="sunnyside logo" />
-      <ul className="footer__link">
-        <li className="footer__item">
-          <a href="#">About</a>
-        </li>
-        <li className="footer__item">
-          <a href="#">Services</a>
-        </li>
-        <li className="footer__item">
-          <a href="#">Projects</a>
-        </li>
-      </ul>
+      <div className="footer__logo-container">
+        <svg width="124" height="24" xmlns="http://www.w3.org/2000/svg">
+          <Logo
+            width={124}
+            height={24}
+            fill="currentColor"
+            className="footer__logo"
+          />
+        </svg>
+        <ul className="footer__links">
+          <li className="footer__item">
+            <a href="#">About</a>
+          </li>
+          <li className="footer__item">
+            <a href="#">Services</a>
+          </li>
+          <li className="footer__item">
+            <a href="#">Projects</a>
+          </li>
+        </ul>
+      </div>
 
-      <li className="footer__logos">
-        <li className="footer__logo">
+      <li className="footer__socialLinks">
+        <li className="footer__link">
           <a href="https://facebook.com">
-            <img src={fbLogo} alt="facebook" />
+            <FbLogo className="footer__socialLogo"/>
           </a>
         </li>
-        <li className="footer__logo">
+        <li className="footer__link">
           <a href="https://instagram.com">
-            <img src={instaLogo} alt="instagram" />
+            <InstaLogo className="footer__socialLogo"/>
           </a>
         </li>
-        <li className="footer__logo">
+        <li className="footer__link">
           <a href="https://x.com">
-            <img src={twitterLogo} alt="twitter/x" />
+            <TwitterLogo className="footer__socialLogo"/>
           </a>
         </li>
-        <li className="footer__logo">
+        <li className="footer__link">
           <a href="https://pinterest.com">
-            <img src={pinLogo} alt="pinterest" />
+            <PinLogo className="footer__socialLogo"/>
           </a>
         </li>
       </li>

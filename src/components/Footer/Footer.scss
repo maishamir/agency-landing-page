@@ -1,3 +1,43 @@
 @use "../../styles/mixins" as *;
 @use "../../styles/typography" as *;
 @use "../../styles/variables" as *;
+
+.footer {
+  &__logo-container {
+    @include flex-gap(2.5rem);
+    align-items: center;
+  }
+
+  &__logo {
+    fill: $green-500;
+  }
+  padding-block: 4.5938rem;
+  @include flex-gap(5rem);
+  align-items: center;
+  background-color: $green-300;
+
+  &__links {
+    @include flex-gap(3.5rem, row);
+    list-style-type: none;
+  }
+
+  &__item {
+    a {
+      text-decoration: none;
+      color: $green-500;
+      @include tp10;
+    }
+  }
+
+  &__socialLinks {
+    @include flex-gap(1.5rem, row);
+    list-style-type: none;
+  }
+
+  &__socialLogo {
+    fill: $green-600;
+    &:hover {
+       fill: white; 
+    }
+  }
+}
