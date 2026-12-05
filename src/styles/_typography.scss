@@ -2,7 +2,7 @@
   font-family: "Fraunces", serif;
   font-weight: 900;
   font-size: $size;
-  line-height: $line-height;
+  line-height: $height;
   letter-spacing: $spacing;
 }
 
@@ -10,16 +10,18 @@
   font-family: "Barlow", sans-serif;
   font-weight: 600;
   font-size: $size;
-  line-height: $line-height;
+  line-height: $height;
   letter-spacing: $spacing;
 }
 
 @mixin tp1 {
   @include fraunces(3.5rem, 125%, 9px);
+  text-transform: uppercase
 }
 
 @mixin tp2 {
   @include fraunces(2.625rem, 125%, 6px);
+  text-transform: uppercase
 }
 
 @mixin tp3 {
