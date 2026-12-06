@@ -10,7 +10,6 @@
     @include tp10;
     align-items: center;
     color: $grey-600;
-
   }
 
   &__image {
@@ -21,11 +20,15 @@
 
   &__author {
     @include flex-gap(0.5rem);
-    text-align: center
+    text-align: center;
+  }
+
+  &__comment {
+    text-align: center;
   }
 
   &__name {
-    @include tp7; 
+    @include tp7;
     color: $grey-950;
   }
 

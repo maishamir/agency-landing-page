@@ -4,6 +4,7 @@ import Footer from "./components/Footer/Footer";
 import Hero from "./components/Hero/Hero";
 import NavBar from "./components/NavBar/NavBar";
 import ServiceSection from "./components/ServiceSection/ServiceSection";
+import TestimonialSection from "./components/TestimonialSection/TestimonialSection";
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
         <Hero />
         <FeatureSection />
         <ServiceSection />
+        <TestimonialSection />
         <Footer />
       </div>
     </div>
