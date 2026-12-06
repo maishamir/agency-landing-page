@@ -3,6 +3,7 @@ import FeatureSection from "./components/FeatureSection/FeatureSection";
 import Footer from "./components/Footer/Footer";
 import Hero from "./components/Hero/Hero";
 import NavBar from "./components/NavBar/NavBar";
+import ServiceSection from "./components/ServiceSection/ServiceSection";
 
 function App() {
   return (
@@ -11,7 +12,7 @@ function App() {
         <NavBar />
         <Hero />
         <FeatureSection />
-
+        <ServiceSection />
         <Footer />
       </div>
     </div>

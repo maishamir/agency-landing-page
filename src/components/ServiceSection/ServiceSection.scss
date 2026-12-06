@@ -1,0 +1,47 @@
+@use "../../styles/mixins" as *;
+@use "../../styles/typography" as *;
+@use "../../styles/variables" as *;
+
+.serviceCard {
+  position: relative;
+  &__image {
+    width: 100%;
+    display: block;
+  }
+
+  &__content {
+    position: absolute;
+    bottom: 3.5rem;
+    @include flex-gap(2rem);
+    align-items: center;
+    left: 1.125rem;
+    right: 1.125rem;
+  }
+
+  &__title {
+    @include tp5;
+
+    &--green {
+      color: $green-600;
+    }
+
+    &--blue{
+      color: $blue-950;
+    }
+
+  }
+
+  &__text {
+    text-align: center;
+    @include tp11;
+
+    &--green {
+      color: $green-600;
+    }
+
+    &--blue{
+      color: $blue-800;
+    }
+
+  }
+}

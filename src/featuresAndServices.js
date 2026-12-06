@@ -33,6 +33,7 @@ export const services = [
     text: "Great design makes you memorable. We deliver artwork that underscores your brand message and captures potential clients' attention.",
     imgURL: graphicDesign,
     desktopImg: graphicDesignDesktop,
+    color: "green",
   },
   {
     id: 2,
@@ -40,5 +41,6 @@ export const services = [
     text: "Increase your credibility by getting the most stunning, high-quality photos that improve your business image.",
     imgURL: photography,
     desktopImg: photographyDesktop,
+    color: "blue",
   },
 ];
