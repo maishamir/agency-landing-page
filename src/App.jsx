@@ -1,17 +1,19 @@
 import "./App.scss";
-import Button from "./components/Button/Button";
+import FeatureSection from "./components/FeatureSection/FeatureSection";
 import Footer from "./components/Footer/Footer";
+import Hero from "./components/Hero/Hero";
 import NavBar from "./components/NavBar/NavBar";
-import TestimonialCard from "./components/TestimonialCard/TestimonialCard";
 
 function App() {
   return (
     <div className="app">
-      <NavBar />
-      <Button />
-      <Button variant="red" />
-      <TestimonialCard />
-      <Footer />
+      <div className="app__container">
+        <NavBar />
+        <Hero />
+        <FeatureSection />
+
+        <Footer />
+      </div>
     </div>
   );
 }
