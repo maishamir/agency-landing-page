@@ -12,7 +12,10 @@
   right: 1.5rem;
   top: 2rem;
 
-
+  @include desktop {
+    left: 2.5rem;
+    right: 2.5rem;
+  }
 
   &__nav {
     display: none;

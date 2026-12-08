@@ -3,36 +3,64 @@
 @use "../../styles/variables" as *;
 
 .featureCard {
-    &__image {
-        width: 100%;
+  @include desktop {
+    display: flex;
+  }
+  &__image {
+    width: 100%;
 
-        @include tablet {
-            max-height: 600px;
-        }
+    @include tablet {
+      height: 600px;
     }
 
-    &__content {
-        @include flex-gap(1.5rem);
-        padding: 4.25rem 1.5rem;
-        align-items: center;
-        text-align: center;
+    @include desktop {
+      height: 100%;
+      width: 50vw;
+    }
+  }
 
-        @include tablet {
-            padding-inline: 10rem;
-        }
+  @include desktop {
+    height: 600px;
+
+    &:nth-of-type(1) {
+      flex-direction: row-reverse;
+    }
+  }
+
+  &__content {
+    @include flex-gap(1.5rem);
+    padding: 4.25rem 1.5rem;
+    align-items: center;
+    text-align: center;
+
+    @include tablet {
+      padding-inline: 10rem;
     }
 
-    &__title {
-        @include tp4;
-        color: $grey-950;
+    @include desktop {
+      flex: 1;
+      align-items: flex-start;
+      text-align: left;
+      padding: 9.625rem 8.625rem;
+      height: 100%;
+    }
+  }
 
-        @include tablet {
-            @include tp3;
-        }
+  &__title {
+    @include tp4;
+    color: $grey-950;
+
+    @include tablet {
+      @include tp3;
     }
 
-    &__text {
-        @include tp10;
-        color: $grey-550;
+    @include desktop {
+      text-align: center;
     }
+  }
+
+  &__text {
+    @include tp10;
+    color: $grey-550;
+  }
 }

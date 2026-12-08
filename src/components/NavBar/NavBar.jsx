@@ -1,11 +1,11 @@
 import Logo from "../../assets/images/logo.svg?react";
 import "./NavBar.scss";
-import hamburger from "../../assets/images/icon-hamburger.svg"
+import hamburger from "../../assets/images/icon-hamburger.svg";
 
 function NavBar() {
   return (
     <header className="navbar">
-      <Logo className="navbar__logo" fill="white"/>
+      <Logo className="navbar__logo" fill="white" />
 
       <nav aria-label="Main Navigation">
         <ul className="navbar__nav">
