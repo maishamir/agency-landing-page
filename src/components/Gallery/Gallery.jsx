@@ -12,20 +12,20 @@ function Gallery() {
   return (
     <div className="gallery">
       <picture>
-        <source media="(min-width >= 1024)" srcSet={milkImgDesktop} />
-        <img src={milkImg} alt="" className="gallery__image"/>
+        <source media="(width >= 1024px)" srcSet={milkImgDesktop} />
+        <img src={milkImg} alt="" className="gallery__image" />
       </picture>
       <picture>
-        <source media="(min-width >= 1024)" srcSet={orangeImgDesktop} />
-        <img src={orangeImg} alt="" className="gallery__image"/>
+        <source media="(width >= 1024px)" srcSet={orangeImgDesktop} />
+        <img src={orangeImg} alt="" className="gallery__image" />
       </picture>
       <picture>
-        <source media="(min-width >= 1024)" srcSet={coneImgDesktop} />
-        <img src={coneImg} alt="" className="gallery__image"/>
+        <source media="(width >= 1024px)" srcSet={coneImgDesktop} />
+        <img src={coneImg} alt="" className="gallery__image" />
       </picture>
       <picture>
-        <source media="(min-width >= 1024)" srcSet={sugarImgDesktop} />
-        <img src={sugarImg} alt="" className="gallery__image"/>
+        <source media="(width >= 1024px)" srcSet={sugarImgDesktop} />
+        <img src={sugarImg} alt="" className="gallery__image" />
       </picture>
     </div>
   );

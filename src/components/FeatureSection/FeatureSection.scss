@@ -5,6 +5,10 @@
 .featureCard {
     &__image {
         width: 100%;
+
+        @include tablet {
+            max-height: 600px;
+        }
     }
 
     &__content {
@@ -12,11 +16,19 @@
         padding: 4.25rem 1.5rem;
         align-items: center;
         text-align: center;
+
+        @include tablet {
+            padding-inline: 10rem;
+        }
     }
 
     &__title {
         @include tp4;
         color: $grey-950;
+
+        @include tablet {
+            @include tp3;
+        }
     }
 
     &__text {

@@ -7,6 +7,10 @@
   &__image {
     width: 100%;
     display: block;
+
+    @include tablet {
+      height: 600px;
+    }
   }
 
   &__content {
@@ -16,6 +20,11 @@
     align-items: center;
     left: 1.125rem;
     right: 1.125rem;
+
+    @include tablet {
+      left: 13.4375rem;
+      right: 13.4375rem;
+    }
   }
 
   &__title {

@@ -5,7 +5,7 @@ function ServiceCard({ desktopImg, imgURL, title, text, color }) {
   return (
     <article className="serviceCard">
       <picture>
-        <source media="(width >= 1024px)" srcSet={desktopImg} />
+        <source media="(width >= 768px)" srcSet={desktopImg} />
         <img src={imgURL} alt={title} className="serviceCard__image" />
       </picture>
 
