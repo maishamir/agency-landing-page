@@ -5,7 +5,7 @@ import "./FeatureSection.scss"
 function FeatureCard({ desktopImg, imgURL, title, text, variant }) {
   return (
     <article className="featureCard">
-      <picture>
+      <picture className="featureCard__img-container">
         <source media="(width >= 1024px)" srcSet={desktopImg} />
         <img src={imgURL} alt={title} className="featureCard__image" />
       </picture>

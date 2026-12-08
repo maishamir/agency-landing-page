@@ -4,6 +4,10 @@
 
 .serviceCard {
   position: relative;
+
+  @include desktop {
+    flex-grow: 1;
+  }
   &__image {
     width: 100%;
     display: block;
