@@ -28,6 +28,7 @@
         @include flex-gap(2rem);
         align-items: center;
         padding-block: 2.5rem;
+        z-index: 2;
 
         &::before {
           content: "";
