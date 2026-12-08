@@ -4,12 +4,21 @@
 
 .serviceCard {
   position: relative;
+
+  @include desktop {
+    flex-grow: 1;
+  }
+
   &__image {
     width: 100%;
     display: block;
 
     @include tablet {
-      height: 600px;
+      aspect-ratio: 32 / 25;
+    }
+
+    @include desktop {
+      aspect-ratio: 6 / 5;
     }
   }
 
@@ -25,6 +34,11 @@
       left: 13.4375rem;
       right: 13.4375rem;
     }
+
+    @include desktop {
+      left: 11.875rem;
+      right: 11.875rem;
+    }
   }
 
   &__title {
@@ -34,10 +48,9 @@
       color: $green-600;
     }
 
-    &--blue{
+    &--blue {
       color: $blue-950;
     }
-
   }
 
   &__text {
@@ -48,14 +61,14 @@
       color: $green-600;
     }
 
-    &--blue{
+    &--blue {
       color: $blue-800;
     }
-
   }
 }
 
-
 .serviceSection {
-  display: flex;
+  @include desktop {
+    display: flex;
+  }
 }

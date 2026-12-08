@@ -5,7 +5,7 @@ import "./FeatureSection.scss"
 function FeatureCard({ desktopImg, imgURL, title, text, variant }) {
   return (
     <article className="featureCard">
-      <picture>
+      <picture className="featureCard__img-container">
         <source media="(width >= 1024px)" srcSet={desktopImg} />
         <img src={imgURL} alt={title} className="featureCard__image" />
       </picture>
@@ -20,7 +20,7 @@ function FeatureCard({ desktopImg, imgURL, title, text, variant }) {
 }
 
 function FeatureSection() {
-  return <section className="featureSection">
+  return <section className="featureSection" id="about">
     {features.map(feature => {
         return <FeatureCard key={feature.id} desktopImg={feature.desktopImg} imgURL={feature.imgURL} title={feature.title} text={feature.text} variant={feature.variant} />
     })}

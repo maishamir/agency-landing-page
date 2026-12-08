@@ -7,7 +7,7 @@ import PinLogo from "../../assets/images/icon-pinterest.svg?react";
 
 function Footer() {
   return (
-    <footer className="footer">
+    <footer className="footer" id="contact">
       <div className="footer__logo-container">
         <svg width="124" height="24" xmlns="http://www.w3.org/2000/svg">
           <Logo

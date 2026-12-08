@@ -10,7 +10,7 @@ import sugarImgDesktop from "../../assets/images/desktop/image-gallery-sugar-cub
 
 function Gallery() {
   return (
-    <div className="gallery">
+    <div className="gallery" id="projects">
       <picture>
         <source media="(width >= 1024px)" srcSet={milkImgDesktop} />
         <img src={milkImg} alt="" className="gallery__image" />

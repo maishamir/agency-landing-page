@@ -3,10 +3,11 @@ import "./Hero.scss";
 function Hero() {
   return (
     <section className="hero">
-        
       <div className="hero__content">
         <h1 className="hero__text">We are creatives</h1>
-        <Arrow />
+        <a href="#about">
+          <Arrow className="hero__arrow bounce" />
+        </a>
       </div>
     </section>
   );

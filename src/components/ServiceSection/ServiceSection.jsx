@@ -19,7 +19,7 @@ function ServiceCard({ desktopImg, imgURL, title, text, color }) {
 
 function ServiceSection() {
   return (
-    <section className="serviceSection">
+    <section className="serviceSection" id="services">
       {services.map((service) => {
         return (
           <ServiceCard

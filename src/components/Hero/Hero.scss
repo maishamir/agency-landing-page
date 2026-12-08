@@ -15,6 +15,16 @@
   background-size: cover;
   padding: 2rem 1.5rem;
 
+  &__arrow {
+    cursor: pointer;
+  }
+
+  .bounce {
+    -moz-animation: bounce 2s infinite;
+    -webkit-animation: bounce 2s infinite;
+    animation: bounce 2s inifite;
+  }
+
   @include tablet {
     background-position: 50% 75%;
   }
@@ -46,7 +56,23 @@
 
     @include tablet {
       padding-inline: 11.0625rem;
-
     }
+  }
+}
+
+@keyframes bounce {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-10px);
+  }
+
+  60% {
+    transform: translateY(-5px);
   }
 }
